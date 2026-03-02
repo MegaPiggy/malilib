@@ -6,6 +6,7 @@ public enum TextFieldType
 	FLOAT       (-1),
 	INTEGER     (-1),
 	STRING      (256),
+	BLOCK_STATE (256),
 	;
 
 	private int maxLength;
